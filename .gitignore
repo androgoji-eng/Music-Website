@@ -1,0 +1,18 @@
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Visual Studio Code
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Sass cache
+.sass-cache/
+
+# Temporary files
+*.log
+*.tmp
